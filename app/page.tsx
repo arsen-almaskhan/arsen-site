@@ -21,7 +21,7 @@ export default function AcademicProfileSite() {
   ];
 
   const research = [
-    "Quantum computing and quantum circuits",
+    "Quantum computing and quantum circuits (YEP?)",
     "Quantum field theory and gravitation",
     "Inverse problems in physics",
     "Mathematical physics and computational modeling",
