@@ -206,7 +206,7 @@ export default function AcademicProfileSite() {
                 contact me by email. You can also replace this block with a Google Form, application
                 instructions, or a lab recruitment note.
               </p>
-              <p className="mt-6 text-lg font-medium">email@example.com</p>
+              <p className="mt-6 text-lg font-medium">arsen.almaskhan.media@gmai.com</p>
             </div>
           </div>
         </section>
