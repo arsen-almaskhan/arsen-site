@@ -21,7 +21,7 @@ export default function AcademicProfileSite() {
   ];
 
   const research = [
-    "Quantum computing and quantum circuits (YEP?)",
+    "Quantum computing and quantum circuits",
     "Quantum field theory and gravitation",
     "Inverse problems in physics",
     "Mathematical physics and computational modeling",
@@ -101,10 +101,10 @@ export default function AcademicProfileSite() {
               <div className="w-full max-w-sm rounded-[2rem] border p-5 shadow-sm">
                 <div className="aspect-[4/5] rounded-[1.5rem] border bg-slate-50" />
                 <div className="mt-4 space-y-2">
-                  <h2 className="text-xl font-semibold">Your Name</h2>
+                  <h2 className="text-xl font-semibold">Arsen Almaskhan</h2>
                   <p className="text-sm text-slate-600">Student Researcher / Founder / Physics Applicant</p>
-                  <p className="text-sm text-slate-600">City, Country</p>
-                  <p className="text-sm text-slate-600">email@example.com</p>
+                  <p className="text-sm text-slate-600">Shymkent, Kazakhstan</p>
+                  <p className="text-sm text-slate-600">arsen.almaskhan.work@gmail.com</p>
                 </div>
               </div>
             </div>
