@@ -36,9 +36,9 @@ export default function AcademicProfileSite() {
   ];
 
   const people = [
-    "Your Name - student researcher",
-    "Mentor / supervisor - add name",
-    "Collaborators - add names",
+    "Arsen Almaskhan - student researcher",
+    "Mentor / supervisor - Michael Good",
+    "Collaborators - Global Youth Quantum Society",
   ];
 
   const media = [
